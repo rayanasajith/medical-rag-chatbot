@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+google-genai
+PyPDF2
+ragas
+datasets
+langchain-google-genai
+langchain-huggingface
